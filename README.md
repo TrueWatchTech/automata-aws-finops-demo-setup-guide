@@ -157,7 +157,7 @@ Create (or use) an IAM principal dedicated to metrics collection and billing rea
 - Open the **Link** tab, click **Add Link**.  
   ![Add Link](./images/23.png)
 - Give the link a friendly name, paste the **EC2 Usage Trends** widget (or dashboard) URL, click **Confirm**, then **Save**.  
-  ![Name & Save Link](./images/24.png)
+  ![Name & Save Link](./images/24-1.png)
 
 ### 7.7 Validate the Drill‑Down
 - In **Product Cost Analysis**, click on the chart and select your new link to drill down into the EC2 usage view.  
